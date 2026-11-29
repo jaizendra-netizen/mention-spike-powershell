@@ -1,0 +1,10 @@
+{
+  "name": "MentionSpikes",
+  "description": "PowerShell module: finds days when brand mentions jump above the recent average from a CSV of daily mention counts, with a window and threshold you set.",
+  "sidebar": [
+    {
+      "title": "Overview",
+      "href": "/"
+    }
+  ]
+}
